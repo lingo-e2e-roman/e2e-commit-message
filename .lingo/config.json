@@ -11,17 +11,20 @@
   ],
   "github": {
     "commit": {
-      "message": "ABC-302 Message beside a long title"
+      "message": "ABC-303 Message beside a misplaced title"
     },
     "workflows": {
       "onPushToDefaultBranch": {
         "enabled": true,
         "pullRequest": {
-          "title": "TTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT"
+          "title": "ABC-304 Valid title"
         }
       },
       "onPullRequest": {
-        "enabled": true
+        "enabled": true,
+        "pullRequest": {
+          "title": "ABC-407 Misplaced title"
+        }
       }
     },
     "safety": {
