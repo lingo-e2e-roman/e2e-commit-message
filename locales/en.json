@@ -3,5 +3,6 @@
   "save": "Save changes",
   "cancel": "Cancel",
   "delete": "Delete",
-  "close": "Close"
+  "close": "Close",
+  "print": "Print"
 }
