@@ -10,15 +10,12 @@
     }
   ],
   "github": {
+    "commit": {
+      "message": "NO-TICKET Update translations"
+    },
     "workflows": {
       "onPushToDefaultBranch": {
-        "enabled": true,
-        "commit": {
-          "message": "ABC-601 First push message"
-        },
-        "pullRequest": {
-          "title": "ABC-602 First title"
-        }
+        "enabled": true
       },
       "onPullRequest": {
         "enabled": true
