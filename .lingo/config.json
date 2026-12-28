@@ -11,13 +11,13 @@
   ],
   "github": {
     "commit": {
-      "message": "NO-TICKET Update translations"
+      "message": "NO-TICKET Message set by the pull request"
     },
     "workflows": {
       "onPushToDefaultBranch": {
         "enabled": true,
         "pullRequest": {
-          "title": "ABC-123 Review new translations"
+          "title": "NO-TICKET Title set by the pull request"
         }
       },
       "onPullRequest": {
