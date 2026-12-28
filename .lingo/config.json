@@ -11,11 +11,14 @@
   ],
   "github": {
     "commit": {
-      "message": "ABC-203 Only the message is set"
+      "message": "NO-TICKET \"Übersetzungen\" für 'Größe' & <b>Maß</b> #1 🌍 `code` $HOME %s \\\\ sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht sehr lange Nachricht Ende"
     },
     "workflows": {
       "onPushToDefaultBranch": {
-        "enabled": true
+        "enabled": true,
+        "pullRequest": {
+          "title": "ABC-204 \"Grüße\" & <i>Titel</i> #1 🌍 `code` ÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄÄ"
+        }
       },
       "onPullRequest": {
         "enabled": true
