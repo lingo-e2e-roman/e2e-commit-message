@@ -2,5 +2,6 @@
   "greeting": "Hello, world",
   "save": "Save changes",
   "cancel": "Cancel",
-  "delete": "Delete"
+  "delete": "Delete",
+  "close": "Close"
 }
