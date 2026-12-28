@@ -12,13 +12,16 @@
   "github": {
     "workflows": {
       "onPushToDefaultBranch": {
-        "enabled": true
-      },
-      "onPullRequest": {
         "enabled": true,
         "commit": {
-          "message": "ABC-606 Only the pull request message is set"
+          "message": "ABC-601 First push message"
+        },
+        "pullRequest": {
+          "title": "ABC-602 First title"
         }
+      },
+      "onPullRequest": {
+        "enabled": true
       }
     }
   }
