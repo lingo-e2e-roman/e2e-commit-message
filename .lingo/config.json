@@ -15,7 +15,10 @@
         "enabled": true
       },
       "onPullRequest": {
-        "enabled": true
+        "enabled": true,
+        "commit": {
+          "message": "ABC-606 Only the pull request message is set"
+        }
       }
     }
   }
