@@ -10,6 +10,9 @@
     }
   ],
   "github": {
+    "commit": {
+      "message": "NO-TICKET Update translations"
+    },
     "workflows": {
       "onPushToDefaultBranch": {
         "enabled": true
@@ -17,9 +20,6 @@
       "onPullRequest": {
         "enabled": true
       }
-    },
-    "safety": {
-      "requireApproval": false
     }
   }
 }
