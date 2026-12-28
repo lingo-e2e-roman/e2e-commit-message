@@ -10,9 +10,6 @@
     }
   ],
   "github": {
-    "commit": {
-      "message": "NO-TICKET Update translations"
-    },
     "workflows": {
       "onPushToDefaultBranch": {
         "enabled": true
