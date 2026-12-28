@@ -10,12 +10,12 @@
     }
   ],
   "github": {
+    "commit": {
+      "message": "ABC-203 Only the message is set"
+    },
     "workflows": {
       "onPushToDefaultBranch": {
-        "enabled": true,
-        "pullRequest": {
-          "title": "ABC-202 Only the title is set"
-        }
+        "enabled": true
       },
       "onPullRequest": {
         "enabled": true
