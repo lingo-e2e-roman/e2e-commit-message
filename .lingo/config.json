@@ -14,16 +14,16 @@
       "onPushToDefaultBranch": {
         "enabled": true,
         "commit": {
-          "message": "NO-TICKET Update translations after merge"
+          "message": "ABC-701 Own push message"
         },
         "pullRequest": {
-          "title": "NO-TICKET Add new translations"
+          "title": "ABC-703 Own title"
         }
       },
       "onPullRequest": {
         "enabled": true,
         "commit": {
-          "message": "NO-TICKET Translate this pull request"
+          "message": "ABC-702 Own pull request message"
         }
       }
     }
