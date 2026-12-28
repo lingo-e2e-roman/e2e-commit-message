@@ -1,13 +1,31 @@
 {
   "engineId": "eng_z1PwEyjyNs9fLiHtm0aB",
   "sourceLocale": "en",
-  "targetLocales": ["de"],
-  "files": [{ "pattern": "locales/en.json" }],
+  "targetLocales": [
+    "de"
+  ],
+  "files": [
+    {
+      "pattern": "locales/en.json"
+    }
+  ],
   "github": {
-    "workflows": {
-      "onPushToDefaultBranch": { "enabled": true },
-      "onPullRequest": { "enabled": true }
+    "commit": {
+      "message": "NO-TICKET Update translations"
     },
-    "safety": { "requireApproval": false }
+    "workflows": {
+      "onPushToDefaultBranch": {
+        "enabled": true,
+        "pullRequest": {
+          "title": "ABC-123 Review new translations"
+        }
+      },
+      "onPullRequest": {
+        "enabled": true
+      }
+    },
+    "safety": {
+      "requireApproval": false
+    }
   }
 }

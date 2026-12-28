@@ -1,4 +1,5 @@
 {
   "greeting": "Hello, world",
-  "save": "Save changes"
+  "save": "Save changes",
+  "cancel": "Cancel"
 }
