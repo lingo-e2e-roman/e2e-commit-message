@@ -10,15 +10,11 @@
     }
   ],
   "github": {
-    "commit": {
-      "message": "ABC-205 Translate labels"
-    },
+    "commit": {},
     "workflows": {
       "onPushToDefaultBranch": {
         "enabled": true,
-        "pullRequest": {
-          "title": "ABC-206 Third title"
-        }
+        "pullRequest": {}
       },
       "onPullRequest": {
         "enabled": true
