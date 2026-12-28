@@ -11,20 +11,17 @@
   ],
   "github": {
     "commit": {
-      "message": "ABC-303 Message beside a misplaced title"
+      "message": "ABC-205 Translate labels"
     },
     "workflows": {
       "onPushToDefaultBranch": {
         "enabled": true,
         "pullRequest": {
-          "title": "ABC-304 Valid title"
+          "title": "ABC-206 Third title"
         }
       },
       "onPullRequest": {
-        "enabled": true,
-        "pullRequest": {
-          "title": "ABC-407 Misplaced title"
-        }
+        "enabled": true
       }
     },
     "safety": {
