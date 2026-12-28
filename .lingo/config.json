@@ -10,11 +10,9 @@
     }
   ],
   "github": {
-    "commit": {},
     "workflows": {
       "onPushToDefaultBranch": {
-        "enabled": true,
-        "pullRequest": {}
+        "enabled": true
       },
       "onPullRequest": {
         "enabled": true
