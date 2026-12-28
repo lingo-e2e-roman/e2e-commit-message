@@ -10,14 +10,11 @@
     }
   ],
   "github": {
-    "commit": {
-      "message": "ABC-200 Refresh translations"
-    },
     "workflows": {
       "onPushToDefaultBranch": {
         "enabled": true,
         "pullRequest": {
-          "title": "ABC-201 Second title"
+          "title": "ABC-202 Only the title is set"
         }
       },
       "onPullRequest": {
