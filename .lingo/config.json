@@ -10,14 +10,11 @@
     }
   ],
   "github": {
-    "commit": {
-      "message": "ABC-300 First line\nSecond line"
-    },
     "workflows": {
       "onPushToDefaultBranch": {
         "enabled": true,
         "pullRequest": {
-          "title": "ABC-301 Title beside a two-line message"
+          "title": "ABC-404 Übersetzungen \"prüfen\" & <i>mergen</i> #1 🌍 `code` ßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßßß"
         }
       },
       "onPullRequest": {
